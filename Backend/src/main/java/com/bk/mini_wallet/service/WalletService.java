@@ -33,7 +33,7 @@ public class WalletService {
     public long getTotalFees() {
         return totalFees;
     }
-     public long calculateFee(long amount) {
+    public long calculateFee(long amount) {
         if(amount <= FEE_THRESHOLD) return 0;
         return amount * FEE_PERCENT / 100;
      }
@@ -58,7 +58,7 @@ public class WalletService {
 
         sender.sub(amount + fee);
         receiver.add(amount);
-        totalFees += amount;
+        totalFees += fee;
 
 
         return new TransferResult(request.getId(), true, "Transfer successful", fee);
