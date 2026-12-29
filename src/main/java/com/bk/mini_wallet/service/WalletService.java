@@ -68,6 +68,6 @@ public class WalletService {
 
 
     private TransferResult reject(TransferRequest request, String reason) {
-        return new TransferResult(request.getId(), false, reason, 0L);
+        return new TransferResult(request.getId(), false, reason, 0);
     }
 }
